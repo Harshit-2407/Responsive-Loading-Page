@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>InnovateX | Digital Solutions</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+    <div class="nav-overlay" id="navOverlay"></div>
+
+
+    <nav class="navbar" id="navbar">
+        <a href="#home" class="nav-logo">
+            <div class="logo-icon">◆</div>
+            <span class="logo-text">InnovateX</span>
+        </a>
+
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#home" data-section="home" class="active">Home</a></li>
+            <li><a href="#about" data-section="about">About</a></li>
+            <li><a href="#services" data-section="services">Services</a></li>
+            <li><a href="#portfolio" data-section="portfolio">Portfolio</a></li>
+            <li><a href="#contact" data-section="contact">Contact</a></li>
+            <li><a href="#contact" class="nav-cta">Get Started</a></li>
+        </ul>
+
+        <button class="hamburger" id="hamburger" aria-label="Toggle navigation menu">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </button>
+    </nav>
+
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <span class="hero-badge">🚀 Digital Agency</span>
+            <h1>We Build <span class="gradient-text">Stunning</span> Digital Experiences</h1>
+            <p>From sleek websites to powerful applications — we craft solutions that elevate your brand and drive real results.</p>
+            <div class="hero-buttons">
+                <a href="#portfolio" class="btn btn-primary">View Our Work</a>
+                <a href="#contact" class="btn btn-outline">Start a Project</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="about">
+        <span class="section-label">About Us</span>
+        <h2 class="section-title">Why Choose InnovateX</h2>
+        <p class="section-subtitle">We combine creativity with cutting-edge technology to deliver exceptional digital products.</p>
+        <div class="about-grid">
+            <div class="about-card">
+                <span class="about-icon">⚡</span>
+                <h3>Lightning Fast</h3>
+                <p>Optimized performance that keeps your users engaged and coming back for more.</p>
+            </div>
+            <div class="about-card">
+                <span class="about-icon">🎨</span>
+                <h3>Pixel-Perfect Design</h3>
+                <p>Every interface is crafted with meticulous attention to detail and user experience.</p>
+            </div>
+            <div class="about-card">
+                <span class="about-icon">🔒</span>
+                <h3>Secure & Reliable</h3>
+                <p>Enterprise-grade security and 99.9% uptime guarantee for peace of mind.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="services">
+        <span class="section-label">Services</span>
+        <h2 class="section-title">What We Offer</h2>
+        <p class="section-subtitle">End-to-end digital solutions tailored to your business needs.</p>
+        <div class="services-grid">
+            <div class="service-card">
+                <span class="service-icon">💻</span>
+                <h3>Web Development</h3>
+                <p>Responsive, high-performance websites built with modern frameworks and best practices.</p>
+            </div>
+            <div class="service-card">
+                <span class="service-icon">📱</span>
+                <h3>Mobile Apps</h3>
+                <p>Native and cross-platform mobile applications that delight users on every device.</p>
+            </div>
+            <div class="service-card">
+                <span class="service-icon">🧠</span>
+                <h3>UI/UX Design</h3>
+                <p>User-centered design that turns complex problems into intuitive, beautiful interfaces.</p>
+            </div>
+            <div class="service-card">
+                <span class="service-icon">📊</span>
+                <h3>SEO & Analytics</h3>
+                <p>Data-driven strategies to boost your online visibility and track meaningful metrics.</p>
+            </div>
+            <div class="service-card">
+                <span class="service-icon">☁️</span>
+                <h3>Cloud Solutions</h3>
+                <p>Scalable cloud infrastructure and DevOps to keep your applications running smoothly.</p>
+            </div>
+            <div class="service-card">
+                <span class="service-icon">🤝</span>
+                <h3>Consulting</h3>
+                <p>Expert guidance to navigate your digital transformation journey with confidence.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="portfolio">
+        <span class="section-label">Portfolio</span>
+        <h2 class="section-title">Recent Work</h2>
+        <p class="section-subtitle">A glimpse into some of our latest projects and success stories.</p>
+        <div class="portfolio-grid">
+            <div class="portfolio-item">
+                <div class="portfolio-img">🛒</div>
+                <div class="portfolio-info">
+                    <h3>E-Commerce Platform</h3>
+                    <p>Full-featured online store with 50K+ monthly visitors.</p>
+                </div>
+            </div>
+            <div class="portfolio-item">
+                <div class="portfolio-img">📋</div>
+                <div class="portfolio-info">
+                    <h3>SaaS Dashboard</h3>
+                    <p>Real-time analytics dashboard for enterprise clients.</p>
+                </div>
+            </div>
+            <div class="portfolio-item">
+                <div class="portfolio-img">🏥</div>
+                <div class="portfolio-info">
+                    <h3>Healthcare App</h3>
+                    <p>Telemedicine solution connecting patients & doctors.</p>
+                </div>
+            </div>
+            <div class="portfolio-item">
+                <div class="portfolio-img">🎓</div>
+                <div class="portfolio-info">
+                    <h3>EdTech Platform</h3>
+                    <p>Interactive learning platform with 100K+ active users.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact">
+        <span class="section-label">Contact</span>
+        <h2 class="section-title">Let's Work Together</h2>
+        <p class="section-subtitle">Have a project in mind? Drop us a message and we'll get back to you within 24 hours.</p>
+        <form class="contact-form" id="contactForm">
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Your Email" required>
+            <textarea placeholder="Tell us about your project..." required></textarea>
+            <button type="submit" class="btn btn-primary">Send Message ✉️</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 InnovateX. All rights reserved. Built with ❤️</p>
+    </footer>
+
+    <script src="j1.js" defer></script>
+</body>
+</html>
